@@ -1,0 +1,6 @@
+@Nard.WebApiPortal_HostAddress = http://localhost:5020
+
+GET {{Nard.WebApiPortal_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
